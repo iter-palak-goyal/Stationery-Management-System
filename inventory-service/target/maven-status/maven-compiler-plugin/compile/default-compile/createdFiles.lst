@@ -1,0 +1,14 @@
+com/stationery/inventoryservice/dto/StationeryItemResponse.class
+com/stationery/inventoryservice/repository/StationeryItemRepository.class
+com/stationery/inventoryservice/entity/Category.class
+com/stationery/inventoryservice/InventoryServiceApplication.class
+com/stationery/inventoryservice/controller/InventoryController.class
+com/stationery/inventoryservice/config/SecurityConfig.class
+com/stationery/inventoryservice/exception/ItemNotFoundException.class
+com/stationery/inventoryservice/service/InventoryServiceImpl.class
+com/stationery/inventoryservice/service/InventoryService.class
+com/stationery/inventoryservice/dto/StationeryItemResponse$Builder.class
+com/stationery/inventoryservice/exception/GlobalExceptionHandler.class
+com/stationery/inventoryservice/entity/StationeryItem$Builder.class
+com/stationery/inventoryservice/entity/StationeryItem.class
+com/stationery/inventoryservice/dto/StationeryItemRequest.class

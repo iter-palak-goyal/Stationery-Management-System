@@ -1,0 +1,12 @@
+/Users/palak2/Desktop/stationery-management/inventory-service/src/main/java/com/stationery/inventoryservice/config/SecurityConfig.java
+/Users/palak2/Desktop/stationery-management/inventory-service/src/main/java/com/stationery/inventoryservice/entity/Category.java
+/Users/palak2/Desktop/stationery-management/inventory-service/src/main/java/com/stationery/inventoryservice/InventoryServiceApplication.java
+/Users/palak2/Desktop/stationery-management/inventory-service/src/main/java/com/stationery/inventoryservice/service/InventoryService.java
+/Users/palak2/Desktop/stationery-management/inventory-service/src/main/java/com/stationery/inventoryservice/repository/StationeryItemRepository.java
+/Users/palak2/Desktop/stationery-management/inventory-service/src/main/java/com/stationery/inventoryservice/entity/StationeryItem.java
+/Users/palak2/Desktop/stationery-management/inventory-service/src/main/java/com/stationery/inventoryservice/exception/GlobalExceptionHandler.java
+/Users/palak2/Desktop/stationery-management/inventory-service/src/main/java/com/stationery/inventoryservice/controller/InventoryController.java
+/Users/palak2/Desktop/stationery-management/inventory-service/src/main/java/com/stationery/inventoryservice/dto/StationeryItemRequest.java
+/Users/palak2/Desktop/stationery-management/inventory-service/src/main/java/com/stationery/inventoryservice/dto/StationeryItemResponse.java
+/Users/palak2/Desktop/stationery-management/inventory-service/src/main/java/com/stationery/inventoryservice/service/InventoryServiceImpl.java
+/Users/palak2/Desktop/stationery-management/inventory-service/src/main/java/com/stationery/inventoryservice/exception/ItemNotFoundException.java
