@@ -1,0 +1,17 @@
+/Users/palak2/Desktop/stationery-management/request-service/src/main/java/com/stationery/requestservice/config/SecurityConfig.java
+/Users/palak2/Desktop/stationery-management/request-service/src/main/java/com/stationery/requestservice/entity/RequestStatus.java
+/Users/palak2/Desktop/stationery-management/request-service/src/main/java/com/stationery/requestservice/service/RequestService.java
+/Users/palak2/Desktop/stationery-management/request-service/src/main/java/com/stationery/requestservice/dto/RequestCreateRequest.java
+/Users/palak2/Desktop/stationery-management/request-service/src/main/java/com/stationery/requestservice/RequestServiceApplication.java
+/Users/palak2/Desktop/stationery-management/request-service/src/main/java/com/stationery/requestservice/dto/RequestStatusUpdateRequest.java
+/Users/palak2/Desktop/stationery-management/request-service/src/main/java/com/stationery/requestservice/dto/InventoryItemDto.java
+/Users/palak2/Desktop/stationery-management/request-service/src/main/java/com/stationery/requestservice/entity/Request.java
+/Users/palak2/Desktop/stationery-management/request-service/src/main/java/com/stationery/requestservice/exception/RequestNotFoundException.java
+/Users/palak2/Desktop/stationery-management/request-service/src/main/java/com/stationery/requestservice/service/RequestServiceImpl.java
+/Users/palak2/Desktop/stationery-management/request-service/src/main/java/com/stationery/requestservice/repository/RequestRepository.java
+/Users/palak2/Desktop/stationery-management/request-service/src/main/java/com/stationery/requestservice/dto/RequestResponse.java
+/Users/palak2/Desktop/stationery-management/request-service/src/main/java/com/stationery/requestservice/exception/InsufficientStockException.java
+/Users/palak2/Desktop/stationery-management/request-service/src/main/java/com/stationery/requestservice/controller/RequestController.java
+/Users/palak2/Desktop/stationery-management/request-service/src/main/java/com/stationery/requestservice/exception/GlobalExceptionHandler.java
+/Users/palak2/Desktop/stationery-management/request-service/src/main/java/com/stationery/requestservice/exception/InvalidRequestException.java
+/Users/palak2/Desktop/stationery-management/request-service/src/main/java/com/stationery/requestservice/client/InventoryClient.java
