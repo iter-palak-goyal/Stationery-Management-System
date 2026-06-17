@@ -1,0 +1,4 @@
+com/stationery/apigateway/config/GatewayConfig.class
+com/stationery/apigateway/filter/JwtAuthenticationFilter.class
+com/stationery/apigateway/ApiGatewayApplication.class
+com/stationery/apigateway/filter/JwtAuthenticationFilter$Config.class
